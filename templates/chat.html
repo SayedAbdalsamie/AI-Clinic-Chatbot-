@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ clinic_name }} — مساعد العيادة</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body data-clinic-name="{{ clinic_name }}">
+  <div class="app">
+    <header class="chat-header">
+      <div class="avatar">🏥</div>
+      <div class="header-text">
+        <h1>{{ clinic_name }}</h1>
+        <p class="status">متصل — اسأل عن العيادة أو الحجز</p>
+      </div>
+    </header>
+
+    <main class="chat-messages" id="messages" aria-live="polite"></main>
+
+    <footer class="chat-input-bar">
+      <textarea
+        id="input"
+        rows="1"
+        placeholder="اكتب رسالتك..."
+        maxlength="2000"
+      ></textarea>
+      <button type="button" id="send" aria-label="إرسال">➤</button>
+    </footer>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

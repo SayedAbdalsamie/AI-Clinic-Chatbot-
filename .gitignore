@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/bookings.db
+*.faiss
+data/faiss_index/*.faiss
+data/faiss_index/meta.json
+*.mp4
